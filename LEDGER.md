@@ -82,3 +82,11 @@ Screenshots (real renders of this app in headless Chromium, 1280x720, seed 1):
 
 - Pending: no server grade yet — entry not submitted. After submit, check the
   entry status and the rounds board (GET /api/competitions/<slug>/rounds).
+
+## Submission
+
+- Submission: 01a22573-90df-77f5-af3d-a1a9c79c2b55
+- Commit: c3dfad0ff81489ec48ac02a2f61b2f5f60dff5a2
+- Repo: https://github.com/lukmannurh/u-nimble-walrus-28-9890-lullock-the-bedtime-puzzle-3298bf95
+- Claim code: AF-PEWM8-PJEM2-KNHK2-44KW8
+- Submitted: 2026-11-29T03:57:58.056Z (parent pipeline)
